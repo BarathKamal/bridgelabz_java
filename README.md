@@ -59,5 +59,43 @@
 | 12-10-2026 | Java IO, Design patterns and Multithreads: Functional interfaces, Types, methods, Lambda Expressions, Types, Implementations, Method References, Types                                        | None                      |
 | 13-10-2026 | Java IO, Design patterns and Multithreads: Optional class, Collections, Comparator, Stream API - Methods, Operations, Primitive streams, Implementation                                       | Different methods         |
 | 14-10-2026 | Java IO, Design patterns and Multithreads: Multithreading - Concurrency, Parallellism, Process, Thread, Runnable interface, Life Cycle, states, methods, implementations                      | None                      |
-
+| 15-10-2026 | DBMS: Practiced MySQL DDL and DML commands, including database and table creation, data insertion, updates, and deletion | None |
+| 16-10-2026 | DBMS: ER diagrams, entity relationships, primary and foreign keys, and database normalization concepts | None |
+| 17-10-2026 | DBMS: SQL joins, table relationships, and indexing for efficient data retrieval | None |
+| 19-10-2026 | DBMS: Stored procedures and triggers, their use cases, and database-side automation | None |
+| 20-10-2026 | JDBC: Established Java database connectivity and practiced executing SQL operations through JDBC | None |
+| 21-10-2026 | JDBC / Address Book App: Reviewed the Address Book application structure and its database integration requirements | None |
+| 22-10-2026 | JDBC / Address Book App: Practiced implementing Address Book operations with database connectivity and CRUD flow | None |
+| 23-10-2026 | Web Programming: HTTP and HTTPS, request-response cycle, headers, request methods, status codes, and payload structure | None |
+| 24-10-2026 | Web Programming: Practiced testing REST APIs using Postman and curl, including GET, POST, PUT, and DELETE requests | None |
+| 26-10-2026 | Web Programming: HTML5 forms, page structure, DOM fundamentals, and handling user input | None |
+| 27-10-2026 | Web Programming: CSS3 styling, Flexbox layouts, responsive design, and media queries | None |
+| 28-10-2026 | JavaScript: Data types, variables, basic programming constructs, arrays, and array operations | None |
+| 29-10-2026 | JavaScript: Objects, classes, exception handling, and practical programming patterns | None |
+| 30-10-2026 | Backend Development: Tomcat server, Servlet fundamentals, request handling, and the role of the servlet container | None |
+| 31-10-2026 | Backend Development: Spring Core, Inversion of Control (IoC), Dependency Injection (DI), and Spring bean fundamentals | None |
+| 02-11-2026 | Spring Boot: REST API development, controllers, request mapping, dependency injection, and request handling | None |
+| 03-11-2026 | Spring Boot: Spring Data JPA, entity persistence, repository operations, and H2 database integration | None |
+| 04-11-2026 | Employee Payroll App: Reviewed application requirements, layered architecture, entity design, and implementation workflow | None |
+| 05-11-2026 | Employee Payroll App: Practiced backend implementation using Spring Boot, REST APIs, service and repository layers, and database operations | None |
+| 06-11-2026 | Ocean Fleet App: Reviewed application requirements, domain model, and structure for managing vessel information and performance | None |
+| 07-11-2026 | Ocean Fleet App: Continued implementation of vessel management and related application functionality | None |
+| 09-11-2026 | Hospital Management App: Reviewed project requirements, backend architecture, entities, and API structure | None |
+| 10-11-2026 | Hospital Management App: Continued Spring Boot implementation for hospital management modules and REST endpoints | None |
+| 11-11-2026 | Spring Security: JWT-based authentication, token generation and validation, authentication flow, and securing REST endpoints | None |
+| 12-11-2026 | Spring Boot: Global exception handling, custom exceptions, application logging, and consistent API error responses | None |
+| 13-11-2026 | Fundoo Notes Backend: Reviewed backend architecture and modules for user management, authentication, and notes management | None |
+| 14-11-2026 | Fundoo Notes Backend: Continued implementation of backend APIs and application functionality using Spring Boot, Spring Security, and JPA | None |
+| 16-11-2026 | Temporal: Introduction to workflow orchestration and durable execution, workflows vs activities, workers, task queues, and Temporal Java SDK fundamentals | None |
+| 17-11-2026 | Temporal: Workflow and activity implementation, retries, timeouts, error handling, signals, queries, and child workflows | None |
+| 18-11-2026 | ReactJS: Introduction to React, component-based architecture, React Virtual DOM, and creating React components | None |
+| 19-11-2026 | ReactJS: Props and state, passing data between components, and managing component state | None |
+| 20-11-2026 | ReactJS: Building layouts with Bootstrap, React components, and responsive grid-based UI structures | None |
+| 21-11-2026 | ReactJS: React tables, lists, conditional rendering, and displaying structured application data | None |
+| 23-11-2026 | Fundoo Notes Frontend: Reviewed frontend requirements, component structure, and integration flow for the notes application | None |
+| 24-11-2026 | Fundoo Notes Frontend: Continued frontend implementation and application integration for user and notes management features | None |
+| 25-11-2026 | Python: Core Python revision, list and tuple data structures, operations, and practice problems | None |
+| 26-11-2026 | Python: Dictionary and set data structures, key operations, and problem-solving practice | None |
+| 27-11-2026 | Python OOP: Classes, objects, attributes, methods, constructors, and object-oriented programming fundamentals | None |
+| 28-11-2026 | Python OOP: Inheritance and polymorphism, method overriding, and code reuse through object-oriented design | None |
 

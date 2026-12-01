@@ -14,6 +14,7 @@ public class GenericPair {
         // Return the second value in the pair.
         B second() { return second; }
     }
+    // Format the paired name and score as a readable sentence.
     static String describe(Pair<String, Integer> pair) {
         return pair.first() + " has score " + pair.second();
     }

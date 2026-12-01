@@ -14,6 +14,7 @@ public class GenericRepository {
         // Remove the object associated with an identifier.
         void delete(ID id) { values.remove(id); }
     }
+    // Demonstrate saving a value and looking it up by its identifier.
     static java.util.Optional<String> sampleRepository() {
         Repository<Integer, String> repository = new Repository<>(); repository.save(7, "Bridge"); return repository.find(7);
     }

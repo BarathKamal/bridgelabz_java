@@ -14,6 +14,7 @@ public class GenericStack {
         // Return whether the stack has no items.
         boolean isEmpty() { return values.isEmpty(); }
     }
+    // Demonstrate that the stack returns the most recently pushed integer.
     static int popTopInteger() {
         Stack<Integer> stack = new Stack<>(); stack.push(10); stack.push(20); return stack.pop();
     }
